@@ -1,5 +1,10 @@
 # 自动化建筑布局生成工具
 
+> **AutoLayoutGen** is a work-in-progress architectural layout generation prototype combining an HTML5 grid-boundary editor (`matrix_generator.html`) with modular Python 3.10+ scripts for room layout synthesis, GNN/LLM-assisted edge-type prediction, and graph visualization.
+>
+> - **Pipeline:** Draw 10×10 or 20×20 closed boundaries in the browser, export JSON matrices, and run the modular Python scripts (`0_gh_*`–`5_gh.py`; set `ARK_API_KEY` in the environment when calling the Volcengine Ark API in module 1).
+> - **Current Status:** Active development—Python modules can be tested locally, while the Rhino 7+ / Grasshopper workflow integration remains work in progress.
+
 **英文名称：AutoLayoutGen**
 
 **⚠️ 项目状态：开发中 ⚠️**
